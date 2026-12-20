@@ -33,40 +33,44 @@
   ],
   "spotify": [
     {
-      "id": "mudrah-farinha-do-mesmo-saco",
-      "url": "https://open.spotify.com/embed/album/55ztRHtnJ0HR1B4IXf7Kz6?si=703e68b107d94304"
+      "id": "1",
+      "url": "https://open.spotify.com/embed/track/6LbNN15gvNbDHLbNA7XNFy"
     },
     {
-      "id": "mudrah-jogo-de-palavras",
-      "url": "https://open.spotify.com/embed/album/3vYbv6N1IHCnlUnY9FTfOi?si=037bc0b6a4894fc3"
+      "id": "2",
+      "url": "https://open.spotify.com/embed/album/55ztRHtnJ0HR1B4IXf7Kz6"
     },
     {
-      "id": "mudrah-paradigmas",
-      "url": "https://open.spotify.com/embed/album/0RJLisOTPQ6bwiGzLDlh3q?si=cMDG1w6KTxiUMtuguAQ3Ug"
+      "id": "3",
+      "url": "https://open.spotify.com/embed/album/3vYbv6N1IHCnlUnY9FTfOi"
     },
     {
-      "id": "mudrah-live",
-      "url": "https://open.spotify.com/embed/album/1cEaECZI5EV8zvRlkqEf6x?si=8sp3WvMrR8Kyhtia2cy-1A"
+      "id": "4",
+      "url": "https://open.spotify.com/embed/album/0RJLisOTPQ6bwiGzLDlh3q"
     },
     {
-      "id": 1,
-      "url": "https://open.spotify.com/embed/album/4zeiMZpsmKJn8cmD8hzJlb?utm_source=generator"
+      "id": "5",
+      "url": "https://open.spotify.com/embed/album/1cEaECZI5EV8zvRlkqEf6x"
     },
     {
-      "id": 2,
-      "url": "https://open.spotify.com/embed/track/0xokSyZC9z5sm4cTAWHko7?utm_source=generator"
+      "id": "6",
+      "url": "https://open.spotify.com/embed/album/4zeiMZpsmKJn8cmD8hzJlb"
     },
     {
-      "id": 3,
-      "url": "https://open.spotify.com/embed/track/43CPjFTYBSwNvmawUkC0jT?utm_source=generator"
+      "id": "7",
+      "url": "https://open.spotify.com/embed/track/0xokSyZC9z5sm4cTAWHko7"
     },
     {
-      "id": 4,
-      "url": "https://open.spotify.com/embed/album/70fCoZAC7HzQoiWEG5HiKi?utm_source=generator"
+      "id": "8",
+      "url": "https://open.spotify.com/embed/track/43CPjFTYBSwNvmawUkC0jT"
     },
     {
-      "id": 5,
-      "url": "https://open.spotify.com/embed/album/25lyYMiE0A6UpKabSEECx5?utm_source=generator"
+      "id": "9",
+      "url": "https://open.spotify.com/embed/album/70fCoZAC7HzQoiWEG5HiKi"
+    },
+    {
+      "id": "10",
+      "url": "https://open.spotify.com/embed/album/25lyYMiE0A6UpKabSEECx5"
     }
   ]
 }

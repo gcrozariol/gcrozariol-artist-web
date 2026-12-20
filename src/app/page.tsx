@@ -43,9 +43,11 @@ export default function Home() {
           </article>
           <article className="flex flex-col gap-10 px-10 lg:px-20 mb-20">
             <p className="font-bold text-3xl">PRODUCED / MIXED</p>
-            {projects.spotify.map((item) => (
-              <SpotifyCard key={item.id} url={item.url} />
-            ))}
+            <div className="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 grid gap-5">
+              {projects.spotify.map((item) => (
+                <SpotifyCard key={item.id} url={item.url} />
+              ))}
+            </div>
           </article>
         </div>
       </main>
