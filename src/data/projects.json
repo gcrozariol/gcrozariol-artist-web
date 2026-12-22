@@ -2,75 +2,143 @@
   "youtube": [
     {
       "id": 5,
+      "videoId": "6xqNEJUTYdc",
       "url": "https://youtu.be/6xqNEJUTYdc",
-      "title": "Guilherme Crozariol - Bow Down [I Prevail]",
+      "title": "Bow Down",
+      "artist": "I Prevail",
       "cover": "https://i.ytimg.com/vi/6xqNEJUTYdc/hq720.jpg"
     },
     {
       "id": 4,
+      "videoId": "_Yred-7YcBo",
       "url": "https://youtu.be/_Yred-7YcBo",
-      "title": "Guilherme Crozariol - Brainwashed (While She Sleeps)",
+      "title": "Brainwashed",
+      "artist": "While She Sleeps",
       "cover": "https://i.ytimg.com/vi/_Yred-7YcBo/hq720.jpg"
     },
     {
       "id": 3,
+      "videoId": "BQjJweqFKWA",
       "url": "https://youtu.be/BQjJweqFKWA",
-      "title": "Guilherme Crozariol - Welcome To Horrorwood [ICE NINE KILLS]",
+      "title": "Welcome To Horrorwood",
+      "artist": "Ice Nine Kills",
       "cover": "https://i.ytimg.com/vi/BQjJweqFKWA/hq720.jpg"
     },
     {
       "id": 2,
+      "videoId": "KMtcCx5Gu9U",
       "url": "https://youtu.be/KMtcCx5Gu9U",
-      "title": "Guilherme Crozariol - Hereafter [Architects]",
+      "title": "Hereafter",
+      "artist": "Architects",
       "cover": "https://i.ytimg.com/vi/KMtcCx5Gu9U/hq720.jpg"
     },
     {
       "id": 1,
+      "videoId": "7DZWNFSIQQM",
       "url": "https://youtu.be/7DZWNFSIQQM",
-      "title": "Guilherme Crozariol & Kasey Karlsen - The American Nightmare [ICE NINE KILLS]",
+      "title": "The American Nightmare",
+      "artist": "Ice Nine Kills",
+      "collaboration": "With Kasey Karlsen",
       "cover": "https://i.ytimg.com/vi/7DZWNFSIQQM/hq720.jpg"
     }
   ],
   "spotify": [
     {
-      "id": "1",
-      "url": "https://open.spotify.com/embed/track/6LbNN15gvNbDHLbNA7XNFy"
-    },
-    {
-      "id": "2",
-      "url": "https://open.spotify.com/embed/album/55ztRHtnJ0HR1B4IXf7Kz6"
-    },
-    {
-      "id": "3",
-      "url": "https://open.spotify.com/embed/album/3vYbv6N1IHCnlUnY9FTfOi"
-    },
-    {
-      "id": "4",
-      "url": "https://open.spotify.com/embed/album/0RJLisOTPQ6bwiGzLDlh3q"
-    },
-    {
-      "id": "5",
-      "url": "https://open.spotify.com/embed/album/1cEaECZI5EV8zvRlkqEf6x"
+      "id": "9",
+      "title": "Janela da Alma",
+      "artist": "Mudrah",
+      "type": "Album",
+      "artwork": "/artwork/9.jpg",
+      "url": "https://open.spotify.com/album/70fCoZAC7HzQoiWEG5HiKi",
+      "embedUrl": "https://open.spotify.com/embed/album/70fCoZAC7HzQoiWEG5HiKi",
+      "roles": ["Mixing"]
     },
     {
       "id": "6",
-      "url": "https://open.spotify.com/embed/album/4zeiMZpsmKJn8cmD8hzJlb"
-    },
-    {
-      "id": "7",
-      "url": "https://open.spotify.com/embed/track/0xokSyZC9z5sm4cTAWHko7"
-    },
-    {
-      "id": "8",
-      "url": "https://open.spotify.com/embed/track/43CPjFTYBSwNvmawUkC0jT"
-    },
-    {
-      "id": "9",
-      "url": "https://open.spotify.com/embed/album/70fCoZAC7HzQoiWEG5HiKi"
+      "title": "Glimpse",
+      "artist": "Gospell",
+      "artwork": "/artwork/6.jpg",
+      "url": "https://open.spotify.com/album/4zeiMZpsmKJn8cmD8hzJlb",
+      "embedUrl": "https://open.spotify.com/embed/album/4zeiMZpsmKJn8cmD8hzJlb",
+      "roles": ["Mixing"]
     },
     {
       "id": "10",
-      "url": "https://open.spotify.com/embed/album/25lyYMiE0A6UpKabSEECx5"
+      "title": "Fortis Rebis",
+      "artist": "Devouring Saturn",
+      "type": "Album",
+      "artwork": "/artwork/10.jpg",
+      "url": "https://open.spotify.com/album/25lyYMiE0A6UpKabSEECx5",
+      "embedUrl": "https://open.spotify.com/embed/album/25lyYMiE0A6UpKabSEECx5",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "4",
+      "title": "Paradigmas",
+      "artist": "Mudrah",
+      "type": "Single",
+      "artwork": "/artwork/4.jpg",
+      "url": "https://open.spotify.com/album/0RJLisOTPQ6bwiGzLDlh3q",
+      "embedUrl": "https://open.spotify.com/embed/album/0RJLisOTPQ6bwiGzLDlh3q",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "5",
+      "title": "Live Session @ Radioativo Estudio",
+      "artist": "Mudrah",
+      "type": "Live recording",
+      "artwork": "/artwork/5.jpg",
+      "url": "https://open.spotify.com/album/1cEaECZI5EV8zvRlkqEf6x",
+      "embedUrl": "https://open.spotify.com/embed/album/1cEaECZI5EV8zvRlkqEf6x",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "2",
+      "title": "Farinha do Mesmo Saco",
+      "artist": "Mudrah",
+      "artwork": "/artwork/2.jpg",
+      "url": "https://open.spotify.com/album/55ztRHtnJ0HR1B4IXf7Kz6",
+      "embedUrl": "https://open.spotify.com/embed/album/55ztRHtnJ0HR1B4IXf7Kz6",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "3",
+      "title": "Jogo de Palavras",
+      "artist": "Mudrah",
+      "artwork": "/artwork/3.jpg",
+      "url": "https://open.spotify.com/album/3vYbv6N1IHCnlUnY9FTfOi",
+      "embedUrl": "https://open.spotify.com/embed/album/3vYbv6N1IHCnlUnY9FTfOi",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "1",
+      "title": "Red King",
+      "artist": "Gospell",
+      "type": "Track",
+      "artwork": "/artwork/1.jpg",
+      "url": "https://open.spotify.com/track/6LbNN15gvNbDHLbNA7XNFy",
+      "embedUrl": "https://open.spotify.com/embed/track/6LbNN15gvNbDHLbNA7XNFy",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "7",
+      "title": "Mulher Demônio",
+      "artist": "Sexta Marcha",
+      "type": "Track",
+      "artwork": "/artwork/7.jpg",
+      "url": "https://open.spotify.com/track/0xokSyZC9z5sm4cTAWHko7",
+      "embedUrl": "https://open.spotify.com/embed/track/0xokSyZC9z5sm4cTAWHko7",
+      "roles": ["Mixing"]
+    },
+    {
+      "id": "8",
+      "title": "O Silêncio Me Fez Mal",
+      "artist": "Skayra",
+      "type": "Track",
+      "artwork": "/artwork/8.jpg",
+      "url": "https://open.spotify.com/track/43CPjFTYBSwNvmawUkC0jT",
+      "embedUrl": "https://open.spotify.com/embed/track/43CPjFTYBSwNvmawUkC0jT",
+      "roles": ["Mixing"]
     }
   ]
 }
